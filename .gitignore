@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# RFR weights (distributed via thesis attachment, not this repo)
+data/inpainting_methods/RFR_inpainting/checkpoint/*.pth
+*.pt
+*.ckpt
+
+# App outputs
+results/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
